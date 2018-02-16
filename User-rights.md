@@ -1,6 +1,6 @@
 Every user
-..*kkk
-*kkk
+* kkk
+..* kkk
 Logged in user 
 ..*
 ..*
