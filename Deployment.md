@@ -2,7 +2,7 @@ In order to deploy this project you need to a have a system with docker and dock
 
 Dockerhub builds automatically the frontend and backend images for both master and dev branches with tags production and dev respectively. These autobuilds are done regardless of the results in Travis builds. 
 
-Since our project codebase is organized by having master, dev and feature branches where features are merged into dev via pull requests and dev branch into master under supervision, there isn't a high probability of serious errors hitting the master branch. Hence, there is not currently any need for a more sophisticated build chain (e.g. building the docker container images in Travis and pushing them to Dockerhub only if the prior tests pass).
+Since our project codebase is organized by having master, dev and feature branches where features are merged into dev via pull requests reviewed by peers and dev branch into master under supervision, there isn't a high likelihood of serious errors hitting the master branch. Hence, there is not currently any need for a more sophisticated build chain (e.g. building the docker container images in Travis and pushing them to Dockerhub only if the prior tests pass).
 
 ### docker-compose.yml
 
