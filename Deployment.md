@@ -55,22 +55,9 @@ DOCKER_COMPOSE_YML_DIR=/root/ohtuprojekti_2018k
 
 cd $DOCKER_COMPOSE_YML_DIR
 DCOMPOSE=`which docker-compose`
-DOCKER=`which docker`
-
-FRONT_ENV=`grep "image: labtool/labtool:" docker-compose.yml| awk -F ":" '{print $2":"$3}'`
-BACK_ENV=`grep "image: labtool/labtool-backend:" docker-compose.yml| awk -F ":" '{print $2":"$3}'`
-
-# COULD CHECK THESE BEFORE EXECUTING COMMANDS
-echo $DCOMPOSE
-echo $DOCKER
-echo $FRONT_ENV
-echo $BACK_ENV
 
 $DCOMPOSE down
-
-$DOCKER pull $FRONT_ENV
-$DOCKER pull $BACK_ENV
-
+$DCOMPOSE pull
 $DCOMPOSE up
 
 ``` 
