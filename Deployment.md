@@ -1,6 +1,6 @@
 In order to deploy this project you need to a have a system with docker and docker-compose available and a job scheduler such as Vixie Cron to be able to automatically update the docker container images. 
 
-Dockerhub builds automatically the frontend and backend images for both master and dev with tags production and test respectively. This autobuild is done regardless of the results of Travis build. 
+Dockerhub builds automatically the frontend and backend images for both master and dev with tags production and dev respectively. This autobuild is done regardless of the results of Travis build. 
 
 Since our project codebase is organized by having master, dev and feature branches where features are merged into dev via pull requests and dev branch into master with supervision, then it should not be possible that any broken code ends up in our master branch. 
 
