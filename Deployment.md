@@ -95,3 +95,9 @@ location /labtool-backend/ {
     proxy_pass http://localhost:6001/;
 }
 ```
+
+### SSL certificate
+
+The above configuration is subject to change. 
+
+Work in launch sequence and ready to explode. Either official SSL certificates for yet nonexistent CNAMEs or letsencrypt free 90d certificates. 
