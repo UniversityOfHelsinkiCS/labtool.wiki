@@ -77,7 +77,7 @@ $DCOMPOSE up
 
 ### Cronjob
 
-Crontab lines in this case to start at system startup and daily at 4 AM automatic update:
+Crontab lines in this case to start at system startup and daily at 4 AM restart with automatic update:
 ```sh
 @reboot    /root/ohtuprojekti_2018k/update.sh >/dev/null 2>&1
 0 4 * * *  /root/ohtuprojekti_2018k/update.sh >/dev/null 2>&1
