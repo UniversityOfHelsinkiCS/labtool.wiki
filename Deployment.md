@@ -1,4 +1,4 @@
-In order to deploy this project you need to a have a system with docker and docker-compose available and a job scheduler such as Vixie Cron to be able to automatically update the docker container images. 
+In order to deploy this project you need to a have a system with docker and docker-compose available and optionally a job scheduler such as Vixie Cron to be able to automatically update the docker container images. Either Nginx or Apache will do, of which only Nginx examples are provided.
 
 Dockerhub builds automatically the frontend and backend images for both master and dev branches with tags production and dev respectively. This autobuild is done regardless of the results of Travis build. 
 
