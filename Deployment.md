@@ -1,16 +1,84 @@
-## Master
-Automatically going to deployment.
+In order to deploy this project you need to a have a system with docker and docker-compose available and a job scheduler such as Vixie Cron to be able to automatically update the docker container images. 
 
-## Dev
-Automatically going to Travis test environment and then via pull request to master.
+Dockerhub builds automatically the frontend and backend images for both master and dev with tags production and test respectively. This autobuild is done regardless of the results of Travis build. 
 
-### Workflow
-We created a new branch for every user task. Any changes would be committed to that branch, which we would merge to dev and then from dev make a pull request to master. If in any step tests do fail, pull reguest to master is denied.
+Since our project codebase is organized by having master, dev and feature branches where features are merged into dev via pull requests and dev branch into master with supervision, then it should not be possible that any broken code ends up in our master branch. 
 
-## Github -> Travis -> Docker
 
-## Travis.yml deployes
+### docker-compose.yml
 
-## About Database
+[docker-compose.yml](https://raw.githubusercontent.com/labtool/labtool/master/docker-compose.yml)
 
-## About Dockerfile
+Current actual working docker-compose.yml file without the TOKEN value:
+```sh
+version: '2'
+services:
+  web:
+    environment:
+      - BACKEND_LOGIN_URL=https://svm-61.cs.helsinki.fi/labtool-backend/login
+      - PUBLIC_URL=https://svm-61.cs.helsinki.fi/labtool/
+      - NODE_ENV=production
+    image: labtool/labtool:test
+    ports:
+     - "6000:3000"
+    depends_on:
+     - backend
+     - db
+  backend:
+    environment:
+      - TOKEN=<CHANGEME>
+      - NODE_ENV=production
+    image: labtool/labtool-backend:test
+    ports:
+      - "6001:3001"
+    depends_on:
+      - db
+  db:
+    environment:
+      PGDATA: /data/pg10.1_labtool_2018k
+    volumes:
+      - /data/pg10.1_labtool_2018k:/data/pg10.1_labtool_2018k
+    image: postgres:10.1
+    restart: unless-stopped
+```
+*note that in this example we are choosing test tag from both [frontend](https://hub.docker.com/r/labtool/labtool/tags/) and [backend](https://hub.docker.com/r/labtool/labtool-backend/tags/) tags. 
+
+### Startup and update shell script
+```sh
+#!/bin/sh
+PATH=/usr/local/bin:/usr/sbin:/usr/sbin:/usr/bin:/sbin:/bin
+
+# CHANGE ME
+DOCKER_COMPOSE_YML_DIR=/root/ohtuprojekti_2018k
+
+
+cd $DOCKER_COMPOSE_YML_DIR
+DCOMPOSE=`which docker-compose`
+DOCKER=`which docker`
+
+FRONT_ENV=`grep "image: labtool/labtool:" docker-compose.yml| awk -F ":" '{print $2":"$3}'`
+BACK_ENV=`grep "image: labtool/labtool-backend:" docker-compose.yml| awk -F ":" '{print $2":"$3}'`
+
+# COULD CHECK THESE BEFORE EXECUTING COMMANDS
+echo $DCOMPOSE
+echo $DOCKER
+echo $FRONT_ENV
+echo $BACK_ENV
+
+$DCOMPOSE down
+
+$DOCKER pull $FRONT_ENV
+$DOCKER pull $BACK_ENV
+
+$DCOMPOSE up
+
+``` 
+
+### Cronjob
+
+Crontab lines in this case to start at system startup and daily at 4 AM automatic update:
+```sh
+@reboot    /root/ohtuprojekti_2018k/update.sh >/dev/null 2>&1
+0 4 * * *  /root/ohtuprojekti_2018k/update.sh >/dev/null 2>&1
+```
+
