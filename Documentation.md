@@ -1,4 +1,4 @@
-Welcome to the labtool wiki!
+### Welcome to the labtool wiki!
 
 [Database](https://github.com/labtool/labtool/wiki/User-rights)
 
