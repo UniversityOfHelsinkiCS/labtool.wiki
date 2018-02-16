@@ -82,3 +82,14 @@ Crontab lines in this case to start at system startup and daily at 4 AM automati
 0 4 * * *  /root/ohtuprojekti_2018k/update.sh >/dev/null 2>&1
 ```
 
+### proxy_pass in nginx.conf
+
+under http server create two locations as following:
+```sh
+location /labtool/ {
+    proxy_pass http://localhost:6000/;
+}
+location /labtool-backend/ {
+    proxy_pass http://localhost:6001/;
+}
+```
