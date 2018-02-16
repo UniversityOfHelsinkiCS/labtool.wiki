@@ -43,6 +43,8 @@ services:
 ```
 *note that in this example we are choosing test tag from both [frontend](https://hub.docker.com/r/labtool/labtool/tags/) and [backend](https://hub.docker.com/r/labtool/labtool-backend/tags/) tags. 
 
+Make sure that the update.sh is executable by root. This because root privileges are a requirement for running docker containers.
+
 ### Startup and update shell script
 ```sh
 #!/bin/sh
