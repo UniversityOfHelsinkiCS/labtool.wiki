@@ -1,6 +1,6 @@
 ### Welcome to the labtool wiki!
 
-[Database](https://github.com/labtool/labtool/wiki/User-rights)
+[Database](https://github.com/labtool/labtool/wiki/Database)
 
 [Deployment](https://github.com/labtool/labtool/wiki/Deployment)
 
