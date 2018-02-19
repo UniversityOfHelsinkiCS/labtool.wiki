@@ -1,3 +1,67 @@
-* Clone project 
-* Use npm install command
-* Then run npm start in frontend, backend and database
+### - Clone project 
+
+### - Getting database up and running:
+
+***
+   - **Option 1**:
+
+create docker-compose.yml into some directory outside of the project directory with the content: 
+```sh
+version: '2'
+services:
+   db:
+    environment:
+      PGDATA: /data/pg10.1_labtool_2018k
+    image: postgres:10.1
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+```
+Type the following in the directory you have docker-compose.yml:
+
+_docker-compose up_
+
+***
+  - **Option 2**:
+
+Install PostgreSQL (read more: https://www.postgresql.org/)
+
+Please make sure your installation satisfies:
+```json
+{
+  "development": {
+    "username": "postgres",
+    "password": "test",
+    "database": "labtool_development",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  }
+```
+***
+
+### - Creating the database and migrations:
+
+In the backend directory of the project make sure you have all the necessary packages installed by running the command:
+_npm install_
+
+To get a fresh new start 
+
+- Backend:
+```sh
+cd /path/to/the/project/directory
+cd backend
+npm install
+npm run dropdb
+npm run createdb
+npm run migrate
+SECRET=MYSECRETRANDOMSTRING npm start
+```
+
+- Frontend:
+
+```sh
+cd /path/to/the/project/directory
+cd labtool2.0
+npm install
+npm start
+```
