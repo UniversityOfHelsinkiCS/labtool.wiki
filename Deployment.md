@@ -14,8 +14,8 @@ version: '2'
 services:
   web:
     environment:
-      - BACKEND_LOGIN_URL=https://svm-61.cs.helsinki.fi/labtool-backend/login
-      - PUBLIC_URL=https://svm-61.cs.helsinki.fi/labtool/
+      - BACKEND_LOGIN_URL=FULL_URI_FOR_BACK_END_LOGIN_PAGE_HERE
+      - PUBLIC_URL=FULL_URI_FOR_FRONT_END_HERE
       - NODE_ENV=production
     image: labtool/labtool:dev
     ports:
