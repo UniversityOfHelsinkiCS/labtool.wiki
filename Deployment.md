@@ -14,10 +14,10 @@ version: '2'
 services:
   web:
     environment:
-      - BACKEND_LOGIN_URL=FULL_URI_FOR_BACK_END_LOGIN_PAGE_HERE
-      - PUBLIC_URL=FULL_URI_FOR_FRONT_END_HERE
+      - BACKEND_LOGIN_URL=https://example.com/path/to/backend/login
+      - PUBLIC_URL=https://example.com/path/to/frontend
       - NODE_ENV=production
-    image: labtool/labtool:dev
+    image: labtool/labtool:test
     ports:
      - "6000:3000"
     depends_on:
@@ -28,7 +28,7 @@ services:
       - TOKEN=CHANGE_ME_TO_ACTUAL_TOKEN
       - NODE_ENV=production
       - SECRET=LONG_RANDOM_STRING_HERE
-    image: labtool/labtool-backend:dev
+    image: labtool/labtool-backend:test
     ports:
       - "6001:3001"
     depends_on:
@@ -42,6 +42,8 @@ services:
     restart: unless-stopped
 ```
 *note that in this example we are choosing test tag from both [frontend](https://hub.docker.com/r/labtool/labtool/tags/) and [backend](https://hub.docker.com/r/labtool/labtool-backend/tags/) tags. 
+
+In your local docker-compose.yml file please do change the environment variables SECRET, BACKEND_LOGIN_URL and PUBLIC_URL 
 
 Make sure that the update.sh is executable by your system super user. This because super user privileges are a requirement for running docker containers.
 
