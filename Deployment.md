@@ -8,7 +8,7 @@ Since our project codebase is organized by having master, dev and feature branch
 
 [docker-compose.yml](https://raw.githubusercontent.com/labtool/labtool/master/docker-compose.yml)
 
-Current actual working docker-compose.yml file without the TOKEN value:
+Current actual working docker-compose.yml file without TOKEN and SECRET values:
 ```sh
 version: '2'
 services:
@@ -43,7 +43,12 @@ services:
 ```
 *note that in this example we are choosing test tag from both [frontend](https://hub.docker.com/r/labtool/labtool/tags/) and [backend](https://hub.docker.com/r/labtool/labtool-backend/tags/) tags. 
 
-In your local docker-compose.yml file please do change the environment variables SECRET, BACKEND_LOGIN_URL and PUBLIC_URL 
+In your local docker-compose.yml file please do change the environment variables TOKEN, SECRET, BACKEND_LOGIN_URL and PUBLIC_URL. The following describes the use for the variables:
+
+* TOKEN is used to authenticate requests with the api that provides actual course data.
+* SECRET is a long string of random characters and numbers which is used as a salt when generating tokens for frontend users.
+* PUBLIC_URL is what the default create-react-app based frontend uses as it's base uri.
+* BACKEND_LOGIN_URL is not used as of yet but would be useful in a situation where the production environments run differently than the development environments. 
 
 Make sure that the update.sh is executable by your system super user. This because super user privileges are a requirement for running docker containers.
 
