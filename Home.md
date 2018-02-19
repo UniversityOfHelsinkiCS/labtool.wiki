@@ -9,7 +9,7 @@
 
 [License](https://github.com/labtool/labtool/wiki/License)
 
-[Running-and-developing-project-locally](https://github.com/labtool/labtool/wiki/Running-and-developing-project-locally)
+[Running (and developing) project locally](https://github.com/labtool/labtool/wiki/Running-and-developing-project-locally)
 
 [User rights](https://github.com/labtool/labtool/wiki/User-rights)
 
