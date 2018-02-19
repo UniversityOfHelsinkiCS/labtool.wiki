@@ -1,4 +1,4 @@
-In order to use the database, you must have postgres installed on your system, configure the server/config/config.json file and give your own postgres username and password as follows: 
+In order to use the database, you must have postgres installed on your system and configure the server/config/config.json file as follows: 
 
 `{
   "development": {
