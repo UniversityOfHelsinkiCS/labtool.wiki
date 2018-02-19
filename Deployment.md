@@ -92,6 +92,4 @@ location /labtool-backend/ {
 
 ### SSL certificate
 
-The above configuration is subject to change. 
-
-Work in launch sequence and ready to explode. Either official SSL certificates for yet nonexistent CNAMEs or letsencrypt free 90d certificates. 
+The SSL sertificate for studies.cs.helsinki.fi will be used for the test production server and assuming on the actual production server. 
