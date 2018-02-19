@@ -1,4 +1,6 @@
-### - Clone project 
+
+### - Cloning the project 
+- clone the project and create your own local copy of the repository
 
 ### - Getting database up and running:
 
@@ -19,7 +21,7 @@ services:
 ```
 Type the following in the directory you have docker-compose.yml:
 
-_docker-compose up_
+```docker-compose up```
 
 ***
   - **Option 2**:
@@ -39,10 +41,10 @@ Please make sure your installation satisfies:
 ```
 ***
 
-### - Creating the database and migrations:
+### - Creating the database and migrations, run project
 
 In the backend directory of the project make sure you have all the necessary packages installed by running the command:
-_npm install_
+```npm install```
 
 To get a fresh new start 
 
