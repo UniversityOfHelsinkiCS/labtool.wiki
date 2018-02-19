@@ -5,6 +5,8 @@
 
 [Database](https://github.com/labtool/labtool/wiki/Database)
 
+[Database init and how to use](https://github.com/labtool/labtool/wiki/Database-init-and-how-to-use)
+
 [Deployment](https://github.com/labtool/labtool/wiki/Deployment)
 
 [License](https://github.com/labtool/labtool/wiki/License)
