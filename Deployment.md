@@ -17,7 +17,7 @@ services:
       - BACKEND_LOGIN_URL=https://svm-61.cs.helsinki.fi/labtool-backend/login
       - PUBLIC_URL=https://svm-61.cs.helsinki.fi/labtool/
       - NODE_ENV=production
-    image: labtool/labtool:test
+    image: labtool/labtool:dev
     ports:
      - "6000:3000"
     depends_on:
@@ -25,9 +25,10 @@ services:
      - db
   backend:
     environment:
-      - TOKEN=<CHANGEME>
+      - TOKEN=CHANGE_ME_TO_ACTUAL_TOKEN
       - NODE_ENV=production
-    image: labtool/labtool-backend:test
+      - SECRET=LONG_RANDOM_STRING_HERE
+    image: labtool/labtool-backend:dev
     ports:
       - "6001:3001"
     depends_on:
