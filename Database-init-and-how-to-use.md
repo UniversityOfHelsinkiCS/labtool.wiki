@@ -16,6 +16,6 @@ In your terminal give the following commands at the root folder, in order to ini
 `$ sequelize db:migrate`
 
 
-Start the server in your terminal with following command at the project root folder:
+Start the server in your terminal with following command at the project root folder (for now in database folder):
 
 `$ npm run start:dev`
