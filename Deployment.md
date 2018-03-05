@@ -28,6 +28,10 @@ services:
       - TOKEN=CHANGE_ME_TO_ACTUAL_TOKEN
       - NODE_ENV=production
       - SECRET=LONG_RANDOM_STRING_HERE
+      - PROD_DB_USERNAME=postgres
+      - PROD_DB_PASSWORD=verysecret
+      - PROD_DB_NAME=labtool_production
+      - PROD_DB_HOSTNAME=db
     image: labtool/labtool-backend:test
     ports:
       - "6001:3001"
@@ -48,7 +52,11 @@ In your local docker-compose.yml file please do change the environment variables
 * TOKEN is used to authenticate requests with the api that provides actual course data.
 * SECRET is a long string of random characters and numbers which is used as a salt when generating tokens for frontend users.
 * PUBLIC_URL is what the default create-react-app based frontend uses as it's base uri.
-* BACKEND_LOGIN_URL is not used as of yet but would be useful in a situation where the production environments run differently than the development environments. 
+* BACKEND_LOGIN_URL is not used as of yet but would be useful in a situation where the production environments run differently than the development environments.
+* PROD_DB_USERNAME is the username which is used to login into Postgresql database.
+* PROD_DB_PASSWORD is the password which is used to login into Postgresql database.
+* PROD_DB_NAME is the name of the database in use.
+* PROD_DB_HOSTNAME is the hostname of the database server.
 
 Make sure that the update.sh is executable by your system super user. This because super user privileges are a requirement for running docker containers.
 
