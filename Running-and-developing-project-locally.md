@@ -45,6 +45,7 @@ Please make sure your installation satisfies:
 
 In the backend directory of the project make sure you have all the necessary packages installed by running the command:
 ```npm install```
+Configurate your .env file as adviced in https://github.com/labtool/labtool/wiki/Dotenv
 
 To get a fresh new start 
 
@@ -56,7 +57,7 @@ npm install
 npm run dropdb
 npm run createdb
 npm run migrate
-SECRET=MYSECRETRANDOMSTRING npm start
+npm start
 ```
 
 - Frontend:
