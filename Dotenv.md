@@ -1,4 +1,4 @@
-If not already found .env file needs to be created with following information to root of backend:
+If not already found .env file needs to be created with following information into root of backend:
 
 DEV_DB_USERNAME=postgres
 
