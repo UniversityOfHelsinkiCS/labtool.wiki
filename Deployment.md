@@ -47,7 +47,7 @@ services:
 ```
 *note that in this example we are choosing test tag from both [frontend](https://hub.docker.com/r/labtool/labtool/tags/) and [backend](https://hub.docker.com/r/labtool/labtool-backend/tags/) tags. 
 
-In your local docker-compose.yml file please do change the environment variables TOKEN, SECRET, BACKEND_LOGIN_URL and PUBLIC_URL. The following describes the use for the variables:
+In your local docker-compose.yml file please do change the environment variables TOKEN, SECRET, BACKEND_LOGIN_URL, PUBLIC_URL along with the variables for the database. The following describes the use for the variables:
 
 * TOKEN is used to authenticate requests with the api that provides actual course data.
 * SECRET is a long string of random characters and numbers which is used as a salt when generating tokens for frontend users.
