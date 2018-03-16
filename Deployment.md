@@ -14,7 +14,7 @@ version: '2'
 services:
   web:
     environment:
-      - REACT_APP_BACKEND_URL=https://example.com/path/to/backend/login
+      - REACT_APP_BACKEND_URL=https://example.com/path/to/backend
       - PUBLIC_URL=https://example.com/path/to/frontend
       - NODE_ENV=production
     image: labtool/labtool:test
@@ -52,7 +52,7 @@ In your local docker-compose.yml file please do change the environment variables
 * TOKEN is used to authenticate requests with the api that provides actual course data.
 * SECRET is a long string of random characters and numbers which is used as a salt when generating tokens for frontend users.
 * PUBLIC_URL is what the default create-react-app based frontend uses as it's base uri.
-* REACT_APP_BACKEND_URL is not used as of yet but make the code cleaner.
+* REACT_APP_BACKEND_URL is not used as of yet but would make the code cleaner.
 * PROD_DB_USERNAME is the username which is used to login into Postgresql database.
 * PROD_DB_PASSWORD is the password which is used to login into Postgresql database.
 * PROD_DB_NAME is the name of the database in use.
