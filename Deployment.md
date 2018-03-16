@@ -97,8 +97,9 @@ location /labtool-backend/ {
     proxy_pass http://localhost:6001/;
 }
 
-*http to https rewrite config yet to be added (in apache terms mod_rewrite).
+
 ```
+*http to https rewrite config yet to be added (in apache terms mod_rewrite).
 
 ### SSL certificate
 
