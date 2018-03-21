@@ -60,7 +60,9 @@ In your local docker-compose.yml file please do change the environment variables
 
 Make sure that the update.sh is executable by your system super user. This because super user privileges are a requirement for running docker containers.
 
-### Startup and update shell script
+### Shell scripts
+
+#### Startup and update
 ```sh
 #!/bin/sh
 PATH=/usr/local/bin:/usr/sbin:/usr/sbin:/usr/bin:/sbin:/bin
@@ -78,19 +80,23 @@ $DCOMPOSE up
 
 ``` 
 
+#### Docker container cleanup 
+
+```sh
+#!/bin/sh
+docker rmi `docker images -f "dangling=true"|grep labtool|awk '{print $3}'`
+```
+
 ### Cronjob
 
 Crontab lines in this case to start at system startup and daily at 4 AM restart with automatic update:
 ```sh
 @reboot    /root/ohtuprojekti_2018k/update.sh >/dev/null 2>&1
 0 4 * * *  /root/ohtuprojekti_2018k/update.sh >/dev/null 2>&1
-```
-Our development test server is set to run every 15 minutes. For that reason it might be useful to have another script that cleans old container images and have it run periodically. In this case we run it every Sunday at 4:05 AM:
+5 4 * * 7  /root/ohtuprojekti_2018k/docker-cleanup.sh >/dev/null 2>&1
 
-```sh
-#!/bin/sh
-docker rmi `docker images -f "dangling=true"|grep labtool|awk '{print $3}'`
 ```
+Our development test server is set to run every 15 minutes. For that reason it might be useful to have another script that cleans old container images and have it run periodically. In this case we run it every Sunday at 4:05 AM.
 
 ### proxy_pass in nginx.conf
 
