@@ -85,7 +85,12 @@ Crontab lines in this case to start at system startup and daily at 4 AM restart 
 @reboot    /root/ohtuprojekti_2018k/update.sh >/dev/null 2>&1
 0 4 * * *  /root/ohtuprojekti_2018k/update.sh >/dev/null 2>&1
 ```
-Our development test server is set to run every 15 minutes. To be added _really_ soon is another cronjob that cleans out the old container data periodically. Otherwise we would run out of space in no time.
+Our development test server is set to run every 15 minutes. For that reason it might be useful to have another script that cleans old container images and have it run periodically. In this case we run it every Sunday at 4:05 AM:
+
+```sh
+#!/bin/sh
+docker rmi `docker images -f "dangling=true"|grep labtool|awk '{print $3}'`
+```
 
 ### proxy_pass in nginx.conf
 
