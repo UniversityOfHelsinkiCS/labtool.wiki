@@ -28,10 +28,10 @@ services:
       - TOKEN=CHANGE_ME_TO_ACTUAL_TOKEN
       - NODE_ENV=production
       - SECRET=LONG_RANDOM_STRING_HERE
-      - PROD_DB_USERNAME=postgres
-      - PROD_DB_PASSWORD=verysecret
-      - PROD_DB_NAME=labtool_production
-      - PROD_DB_HOSTNAME=db
+      - DB_USERNAME=postgres
+      - DB_PASSWORD=verysecret
+      - DB_NAME=labtool_production
+      - DB_HOST=db
     image: labtool/labtool-backend:test
     ports:
       - "6001:3001"
