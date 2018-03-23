@@ -61,6 +61,14 @@ npm run migrate
 npm start
 ```
 
+For the backend, if you like, you can import the courses to your local development database by running while the backend is running the following:
+
+```sh
+cd /path/to/the/project/backend
+npm run import_courses
+``` 
+
+
 - Frontend:
 
 ```sh
