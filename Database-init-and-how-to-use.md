@@ -1,21 +1,12 @@
-In order to use the database, you must have postgres installed on your system and configure the server/config/config.json file as follows: 
+In order to use the database, you must have postgresql installed on your system and environment file set as adviced in [dotenv](https://github.com/labtool/labtool/wiki/Dotenv)-guide.
 
-`{
-  "development": {
-    "username": "myUsername",
-    "password": "myPassword",
-    ...
-  },
-...
-}`
+In your terminal give the following commands at the backend folder, in order to initiate the database:
 
-In your terminal give the following commands at the root folder, in order to initiate the database:
+`$ npm run createdb`
 
-`$ sequelize db:create`
-
-`$ sequelize db:migrate`
+`$ npm run migrate`
 
 
 Start the server in your terminal with following command at the project root folder (for now in database folder):
 
-`$ npm run start:dev`
+`$ npm run start`
