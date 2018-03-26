@@ -53,10 +53,10 @@ In your local docker-compose.yml file please do change the environment variables
 * SECRET is a long string of random characters and numbers which is used as a salt when generating tokens for frontend users.
 * PUBLIC_URL is what the default create-react-app based frontend uses as it's base uri.
 * REACT_APP_BACKEND_URL is not used as of yet but would make the code cleaner.
-* PROD_DB_USERNAME is the username which is used to login into Postgresql database.
-* PROD_DB_PASSWORD is the password which is used to login into Postgresql database.
-* PROD_DB_NAME is the name of the database in use.
-* PROD_DB_HOSTNAME is the hostname of the database server.
+* DB_USERNAME is the username which is used to login into PostgreSQL database.
+* DB_PASSWORD is the password which is used to login into PostgreSQL database.
+* DB_NAME is the name of the database in use.
+* DB_HOST is the hostname of the database server.
 
 Make sure that the update.sh is executable by your system super user. This because super user privileges are a requirement for running docker containers.
 
