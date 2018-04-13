@@ -1,1 +1,1 @@
-![picture](https://github.com/labtool/labtool/blob/2_02_documentation/documentation/labtool_database.png)
+![picture](https://drive.google.com/file/d/1ftAMeKi2StDyN3BPw7KbpvgZielSD2Wn/view?usp=sharing)
