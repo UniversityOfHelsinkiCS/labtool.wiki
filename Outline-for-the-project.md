@@ -8,6 +8,7 @@ Files associated with the frontend are found in the path /labtool2.0 and the Doc
 
 * react-scripts are used for something
 * redux-thunk?
+* tests
 
 ## Backend
 
@@ -27,5 +28,10 @@ Files associated with the frontend are found in the path /labtool2.0 and the Doc
     * authenticate: uses request.token and decodes it with jwt and sets request.authenticated as a json which indicates if the request was "authenticated" or not. 
       - application_helpers.js has controller_before_auth_check_action() method which checks request.authenticated and and ends request processing with 401 Unauthorized unless authenticated. This method is seen first at any controller action where the user needs to be authenticated.
       - better way certainly possible to do e.g. having the whole check and discontinuation of request processing in a middleware.
- 4. Admin page /admin path not in interaction with the frontend.
+ 6. Admin page /admin path not in interaction with the frontend.
     * implemented using PUG layout which is again Ruby on Rails alike having its view template in the path /backend/views/index.pug
+ 7. Tests "implemented" with mocha and supertest. Http requests mocked with nock.
+
+## Travis
+
+ 1. 
