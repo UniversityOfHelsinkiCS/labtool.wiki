@@ -32,6 +32,10 @@ Files associated with the frontend are found in the path /labtool2.0 and the Doc
     * implemented using PUG layout which is again Ruby on Rails alike having its view template in the path /backend/views/index.pug
  7. Tests "implemented" with mocha and supertest. Http requests mocked with nock.
 
-## Travis
+# Travis & Dockerhub
 
- 1. 
+
+ 1.  split into stages, tests and integration tests, where the almost nonexistent tests for backend and frontend are run in separate build jobs and the latter integration test stage with no actual tests run only if the backend and frontend tests both pass.
+
+2. 
+ 
