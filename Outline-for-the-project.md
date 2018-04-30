@@ -24,7 +24,8 @@ Files associated with the frontend are found in the path /labtool2.0 and the Doc
  5. Middlewares located in /backend/app.js and are run before any request is processed
     * extractToken: reads the header Authorization and extracts the token and saves it in the request.token variable
       - perhaps unnecessary completely since the next function may be the sole consumer of the variable
-    * authenticate: uses request.token and decodes it with jwt and sets request.authenticated as a json which indica
-      - application_helpers.js has 
+    * authenticate: uses request.token and decodes it with jwt and sets request.authenticated as a json which indicates if the request was "authenticated" or not. 
+      - application_helpers.js has controller_before_auth_check_action() method which checks request.authenticated and and ends request processing with 401 Unauthorized unless authenticated. This method is seen first at any controller action where the user needs to be authenticated.
+      - better way certainly possible to do e.g. having the whole check and discontinuation of request processing in a middleware.
  4. Admin page /admin path not in interaction with the frontend.
     * implemented using PUG layout which is again Ruby on Rails alike having its view template in the path /backend/views/index.pug
