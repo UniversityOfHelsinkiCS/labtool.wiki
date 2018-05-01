@@ -17,7 +17,8 @@ Files associated with the frontend are found in the path /labtool2.0 and the Doc
  2. Uses Express for application routing into Ruby on Rails alike controllers
     * asd
  3. Sequelize ORM is being used as the database backend with its models. 
-    * asd
+    * PostgreSQL 10.1 version is being used in this project for local development and in the intended deployment environment
+    * No model methods have been used since those seemed too complicated to use. 
  4. Somewhat Ruby on Rails alike application helpers implemented but differentiating 
     * /backend/server/helpers/application_helper.js intended to store application wide commonly used functions
     * each controller has its own helper which imports functions from application_helpers and exports them along with the functions associated only to the controller.
@@ -34,8 +35,12 @@ Files associated with the frontend are found in the path /labtool2.0 and the Doc
 
 ## Travis & Dockerhub
 
-
- 1.  split into stages, tests and integration tests, where the almost nonexistent tests for backend and frontend are run in separate build jobs and the latter integration test stage with no actual tests run only if the backend and frontend tests both pass.
-
-2. 
- 
+ 1.  Split into stages, tests and integration tests, where the almost nonexistent tests for backend and frontend are run in separate build jobs and the latter integration test stage with no actual tests run only if the backend and frontend tests both pass.
+    * The good thing about not having too many tests at this point is that the project is highly modifiable. Nothing has been carved into stone that something has to be implemented some way.
+    
+ 2. Dockerhub has two main tags which are set to watch changes on the github master and dev branches. 
+    * It automatically builds a container for each based on the dockerfiles: 
+      - frontend: /Dockerfile
+      - backend: /backend/Dockerfile
+    * The containers are not production ready and cannot be as such truely used in production. Instead Dockerfiles should make the containers at runtime build the application using environment variables supplied from the docker-compose.yml
+    * more info about the deployment and configuration in 
