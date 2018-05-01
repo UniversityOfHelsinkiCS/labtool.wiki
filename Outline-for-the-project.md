@@ -43,7 +43,7 @@ Files associated with the frontend are found in the path /labtool2.0 and the Doc
 
  1.  Split into stages, tests and integration tests, where the almost nonexistent tests for backend and frontend are run in separate build jobs and the latter integration test stage with no actual tests run only if the backend and frontend tests both pass.
     * The good thing about not having too many tests at this point is that the project is highly modifiable. Nothing has been carved into stone that something has to be implemented some way.
-    
+    * For frontend tests react-scripts test does not return 1 as a indicator for failure which means that some other tester had to be used, like Jest.
  2. Dockerhub has two main tags which are set to watch changes on the github master and dev branches. 
     * It automatically builds a container for each based on the dockerfiles: 
       - frontend: /Dockerfile
