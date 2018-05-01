@@ -43,4 +43,4 @@ Files associated with the frontend are found in the path /labtool2.0 and the Doc
       - frontend: /Dockerfile
       - backend: /backend/Dockerfile
     * The containers are not production ready and cannot be as such truely used in production. Instead Dockerfiles should make the containers at runtime build the application using environment variables supplied from the docker-compose.yml
-    * more info about the deployment and configuration in 
+    * more info about the deployment and configuration in the [deployment](https://github.com/labtool/labtool/wiki/Deployment) wiki page.
