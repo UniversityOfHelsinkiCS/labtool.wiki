@@ -9,4 +9,6 @@ ADMIN_PW=something
 ```
 
 Frontend .env file has the paths of the backend. You can add different routes depending on the production eviroment
+```
 REACT_APP_BACKEND_URL=BACKENDPATH
+```
