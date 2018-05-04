@@ -10,6 +10,8 @@ Files associated with the frontend are found in the path /labtool2.0 and the Doc
 * redux-thunk?
 * Front tests use [Jest](https://facebook.github.io/jest/)
 * All views are created with [Sematic UI React](https://react.semantic-ui.com/introduction)
+* Folder structure: All components have their own folder, for example views are located in src/components/pages
+* App.js contains all routes 
 
 
 ## Backend
