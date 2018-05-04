@@ -6,12 +6,38 @@ Files associated with the frontend are found in the path /labtool2.0 and the Doc
 
 ## Frontend 
 
-* react-scripts are used for something
-* redux-thunk?
-* Front tests use [Jest](https://facebook.github.io/jest/)
-* All views are created with [Sematic UI React](https://react.semantic-ui.com/introduction)
-* Folder structure: All components have their own folder, for example views are located in src/components/pages
-* App.js contains all routes 
+
+The frontend of the project **(labtool2.0)** is structured in a following way:
+
+### Index.js and App.js
+**Index.js** is the file that is started when you run the project. It contains some imports for the whole application
+such as redux provider and redux store, and react-router. 
+
+**app.js** main purpose is to provide the routes for the paths of the application. It also has the navigation bar
+and is the component that checks that a) user is logged in b) user has set an e-mail. After these two conditions
+have been met, the routes actually start to function.
+
+### Reducer folder and Store.js (Redux)
+**Reducers** are all located src/reducers folder. They make use of Redux to create stores for the application, that it uses to provide the information to be displayed on different pages. 
+
+**store.js** is located on the root on the folder, and imports all reducers created to reducers folder. store.js also imports the middlewares that redux uses, which in this case are thunk, that makes async actions in redux possible, and apiConnection, that is explained below.
+
+### Util folder (apiConnection)
+**apiConnection.js** is a middleware that fusions axios, the module that communicates with the api, and redux.
+You use it with the function "callController" that is inside the file. callController is given the following things:
+- route, which is the last part of the api's address that is called **(www.api.com/{thisIsRoute})**
+- prefix, which is the redux dispatch messages identifier
+- method, ex post get put
+- payload, which is the data that is posted in case of post or put etc.
+ 
+After this, apiConnections function handleRequest, which is a redux listener, hears the request and puts it on callApi which then calls axios. Then if, the request didnt result in error a **prefix_SUCCESS** message is dispatched, which other reducers can use to do stuff. If the axios request results in an error, a **prefix_FAILURE** message is dispatched, which again, other reducers can listen and react accordingly.
+
+### Services folder
+**Services** is located in src/services. It contains all the requests that the application uses to make apiConnection calls. It has the paths and prefixes and routes hardcoded which apiconnection uses.
+
+### Components
+src/components/pages contains all the pages the application uses. They use semantic-ui (https://react.semantic-ui.com/introduction) library and make heavy use of the the redux stores (app.js also uses these!). They also import the api communication methods from services folder.
+
 
 
 ## Backend
