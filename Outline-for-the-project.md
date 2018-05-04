@@ -8,7 +8,7 @@ Files associated with the frontend are found in the path /labtool2.0 and the Doc
 
 * react-scripts are used for something
 * redux-thunk?
-* Front tests are created with Jest
+* Front tests use [Jest](https://facebook.github.io/jest/)
 * All views are created with [Sematic UI React](https://react.semantic-ui.com/introduction)
 
 
