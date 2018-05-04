@@ -1,1 +1,1 @@
-![picture](https://github.com/labtool/labtool/blob/dev/backend/labtool_database.png)
+![picture](images/labtool_database.png)
