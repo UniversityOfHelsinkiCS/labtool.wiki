@@ -89,3 +89,9 @@ cd labtool2.0
 npm install
 npm start
 ```
+
+***
+
+### - Testing
+
+see "Running tests"
