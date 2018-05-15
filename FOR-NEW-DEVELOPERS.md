@@ -32,6 +32,10 @@ services:
       - "5432:5432"
     restart: unless-stopped
 ```
+
+You might have postgresql already on your system and running. To take care of that, type
+```sudo service postgresql stop```
+
 Type the following in the directory you have docker-compose.yml:
 
 ```sudo docker-compose up```
