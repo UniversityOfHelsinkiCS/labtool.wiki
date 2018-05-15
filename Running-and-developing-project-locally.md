@@ -7,7 +7,17 @@
 ***
    - **Option 1**:
 
-create docker-compose.yml into some directory outside of the project directory with the content: 
+Download Docker. Follow the instrcutions on https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-from-a-package 
+
+Check to make sure Docker daemon is runnin by typing
+
+```sudo systemctl status docker```
+
+If it is not, type
+
+```sudo systemctl start docker```
+
+Create docker-compose.yml into some directory outside of the project directory (one level up) with the content: 
 ```sh
 version: '2'
 services:
@@ -21,7 +31,7 @@ services:
 ```
 Type the following in the directory you have docker-compose.yml:
 
-```docker-compose up```
+```sudo docker-compose up```
 
 ***
   - **Option 2**:
@@ -42,6 +52,8 @@ Please make sure your installation satisfies:
 ***
 
 ### - Creating the database and migrations, run project
+
+Make sure you have ```npm``` installed to your system.
 
 In the backend directory of the project make sure you have all the necessary packages installed by running the command:
 ```npm install```
