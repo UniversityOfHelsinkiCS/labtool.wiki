@@ -1,3 +1,6 @@
+Follor there steps in order.
+
+(Use Linux.)
 
 ### - Cloning the project 
 - clone the project and create your own local copy of the repository
@@ -5,7 +8,7 @@
 ### - Getting database up and running:
 
 ***
-   - **Option 1**:
+   - **Option 1 (PREFERRED METHOD)**:
 
 Download Docker. Follow the instrcutions on https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-from-a-package 
 
@@ -34,7 +37,7 @@ Type the following in the directory you have docker-compose.yml:
 ```sudo docker-compose up```
 
 ***
-  - **Option 2**:
+  - **Option 2 (DEPRICATED)**:
 
 Install PostgreSQL (read more: https://www.postgresql.org/)
 
