@@ -6,12 +6,12 @@
 
 in the backend repository, run
 
+```npm run create_test_db``` and then
+
 ```npm test```
 
    - **Frontend**:
 
 in the labtool2.0 repository, run
-
-```npm run create_test_db``` and then
 
 ```npm test```
