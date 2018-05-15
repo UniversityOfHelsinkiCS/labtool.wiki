@@ -102,3 +102,7 @@ npm start
 ### - Testing
 
 see "Running tests"
+
+### - Code style
+
+see "Linting"
