@@ -1,4 +1,4 @@
-Follor there steps in order.
+Follow these steps in order.
 
 (Use Linux.)
 
