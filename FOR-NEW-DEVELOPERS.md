@@ -67,6 +67,8 @@ In the backend directory of the project make sure you have all the necessary pac
 
 Configurate your .env file as adviced in https://github.com/labtool/labtool/wiki/Dotenv
 
+Make sure you have Docker running in another console before continuing.
+
 To get a fresh new start 
 
 - Backend:
