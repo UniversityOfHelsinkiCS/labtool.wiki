@@ -79,7 +79,7 @@ npm install
 npm run dropdb
 npm run createdb
 npm run migrate
-npm start
+npm run watch
 ```
 
 For the backend, if you like, you can import the courses to your local development database by running while the backend is running the following:
