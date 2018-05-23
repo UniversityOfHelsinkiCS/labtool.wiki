@@ -1,6 +1,9 @@
 ### - Running tests locally
 
-(After completing the steps described in "Running and developing project locally":)
+(After completing the steps described in "FOR NEW DEVELOPERS":)
+
+Take care that docker is running.
+Take care that backend is not running.
 
    - **Backend**:
 
