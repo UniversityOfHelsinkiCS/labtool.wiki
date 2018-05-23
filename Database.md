@@ -1,1 +1,1 @@
-![picture](images/labtool_database.png)
+![database diagram](https://user-images.githubusercontent.com/22522302/40421107-5ab5050a-5e93-11e8-9b17-2a1daefe3e13.png)
