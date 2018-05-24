@@ -28,6 +28,8 @@ After this, you should get a notification in the terminal, saying:
 
 You can now start your front- and backend normally and your project will use the fake kurki instead of the real one.
 
+Remember to log in with one of the test users from users.js. The password for all of them is ```password```.
+
 ### NOTES
 
 Please note that backend admin page shows a duplicate for each course when using fake-Kurki.
