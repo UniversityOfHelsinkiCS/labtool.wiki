@@ -10,8 +10,10 @@ Tip: You can add both and comment the one you don't use with #
 
 # HOW TO RUN
 
-```npm install
-npm start```
+```sh
+npm install
+npm start
+```
 
 # NOTES
 
