@@ -2,11 +2,13 @@ App for simulating KurkiAPI
 
 ### HOW TO CONFIGURE
 
-In your /backend, edit your .env file and add the following line:
+In your /backend, edit your .env file and add the following line(s):
 
-KURKI_URL=http://localhost:3002 (fake-Kurki) or
+KURKI_URL=http://localhost:3002 
  
-KURKI_URL=https://opetushallinto.cs.helsinki.fi (real-Kurki)
+KURKI_URL=https://opetushallinto.cs.helsinki.fi
+
+The first one is the fake kurki and the latter the real oen
 
 Tip: You can add both and comment the one you don't use with #
 
