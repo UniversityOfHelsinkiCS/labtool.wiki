@@ -17,7 +17,7 @@ services:
       - REACT_APP_BACKEND_URL=https://example.com/path/to/backend
       - PUBLIC_URL=https://example.com/path/to/frontend
       - NODE_ENV=production
-    image: labtool/labtool:test
+    image: labtool/labtool:production
     ports:
      - "6000:3000"
     depends_on:
@@ -32,7 +32,11 @@ services:
       - DB_PASSWORD=verysecret
       - DB_NAME=labtool_production
       - DB_HOST=db
-    image: labtool/labtool-backend:test
+      - ADMIN_PW=changeme
+      - KURKI_URL=https://opetushallinto.cs.helsinki.fi
+    volumes:
+      - /data/scripts_labtool_2018k:/data/scripts_labtool_2018k
+    image: labtool/labtool-backend:production
     ports:
       - "6001:3001"
     depends_on:
@@ -45,7 +49,7 @@ services:
     image: postgres:10.1
     restart: unless-stopped
 ```
-*note that in this example we are choosing test tag from both [frontend](https://hub.docker.com/r/labtool/labtool/tags/) and [backend](https://hub.docker.com/r/labtool/labtool-backend/tags/) tags. 
+*note that in this example we are choosing production tag from both [frontend](https://hub.docker.com/r/labtool/labtool/tags/) and [backend](https://hub.docker.com/r/labtool/labtool-backend/tags/) tags.
 
 In your local docker-compose.yml file please do change the environment variables TOKEN, SECRET, BACKEND_LOGIN_URL, PUBLIC_URL along with the variables for the database. The following describes the use for the variables:
 
@@ -57,6 +61,7 @@ In your local docker-compose.yml file please do change the environment variables
 * DB_PASSWORD is the password which is used to login into PostgreSQL database.
 * DB_NAME is the name of the database in use.
 * DB_HOST is the hostname of the database server.
+* ADMIN_PW is the password used to access the backend admin page.
 
 Make sure that the update.sh is executable by your system super user. This because super user privileges are a requirement for running docker containers.
 
