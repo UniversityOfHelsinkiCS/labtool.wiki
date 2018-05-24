@@ -1,3 +1,5 @@
+App for simulating KurkiAPI
+
 # HOW TO USE
 
 In your /backend, edit your .env file and add the following line:
@@ -8,8 +10,8 @@ Tip: You can add both and comment the one you don't use with #
 
 # HOW TO RUN
 
-npm install
-npm start
+> npm install
+> npm start
 
 # NOTES
 
