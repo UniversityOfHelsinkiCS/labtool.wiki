@@ -10,7 +10,7 @@ KURKI_URL=http://localhost:3002
 KURKI_URL=https://opetushallinto.cs.helsinki.fi
 ```
 
-The first one is the fake kurki and the latter the real oen
+The first one is the fake kurki and the latter the real one
 
 Tip: You can add both and comment the one you don't use with #
 
