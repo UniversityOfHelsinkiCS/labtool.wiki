@@ -1,6 +1,6 @@
 App for simulating KurkiAPI
 
-# HOW TO USE
+### HOW TO USE
 
 In your /backend, edit your .env file and add the following line:
 
@@ -8,14 +8,14 @@ KURKI_URL = "http://localhost:3002" (fake-Kurki) or KURKI_URL = "https://opetush
 
 Tip: You can add both and comment the one you don't use with #
 
-# HOW TO RUN
+### HOW TO RUN
 
 ```sh
 npm install
 npm start
 ```
 
-# NOTES
+### NOTES
 
 Please note that backend admin page shows a duplicate for each course when using fake-Kurki.
 
