@@ -1,6 +1,6 @@
 App for simulating KurkiAPI
 
-### HOW TO USE
+### HOW TO CONFIGURE
 
 In your /backend, edit your .env file and add the following line:
 
