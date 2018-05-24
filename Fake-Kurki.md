@@ -4,9 +4,9 @@ App for simulating KurkiAPI
 
 In your /backend, edit your .env file and add the following line(s):
 
-KURKI_URL=http://localhost:3002 
+```KURKI_URL=http://localhost:3002 
  
-KURKI_URL=https://opetushallinto.cs.helsinki.fi
+KURKI_URL=https://opetushallinto.cs.helsinki.fi```
 
 The first one is the fake kurki and the latter the real oen
 
