@@ -4,16 +4,24 @@ App for simulating KurkiAPI
 
 In your /backend, edit your .env file and add the following line:
 
-KURKI_URL = "http://localhost:3002" (fake-Kurki) or KURKI_URL = "https://opetushallinto.cs.helsinki.fi" (real-Kurki)
+KURKI_URL=http://localhost:3002 (fake-Kurki) or 
+KURKI_URL=https://opetushallinto.cs.helsinki.fi (real-Kurki)
 
 Tip: You can add both and comment the one you don't use with #
 
 ### HOW TO RUN
+If you're running fake kurki for the first time, remember to run npm install in the Kurki_Simulation directory. Otherwise it's not required.
 
 ```sh
-npm install
+cd labtool/Kurki_Simulation
+npm install (if using for the first time)
 npm start
 ```
+After this, you should get a notification in the terminal, saying:
+
+``` Fake Kurki listening on port 3002. ```
+
+You can now start your front- and backend normally and your project will use the fake kurki instead of the real one.
 
 ### NOTES
 
