@@ -14,7 +14,7 @@ Tip: You can add both and comment the one you don't use with #
 If you're running fake kurki for the first time, remember to run npm install in the Kurki_Simulation directory. Otherwise it's not required.
 
 ```sh
-cd labtool/Kurki_Simulation
+cd /labtool/Kurki_Simulation
 npm install (if using for the first time)
 npm start
 ```
