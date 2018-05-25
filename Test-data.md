@@ -54,6 +54,6 @@ otmohjaaja
 tsohaopiskelija1  
 ...  
 tsohaohjaaja  
-tilpeopiskelija1  
+tiliopiskelija1  
 ...  
-tilpeohjaaja
+tiliohjaaja
