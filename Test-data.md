@@ -15,13 +15,13 @@ At backend folder:
 
 ### Deleting test data
 
-`$ npm run delete_test_data
+`$ npm run delete_test_data`
 
 ### Test data users
 Test data contains various users to use in diffent scenarios  
 * Username format for students is {course}opiskelija{n} where 
-..* for course = {tira, otm} n = {1, 2, 3, 4}  
-..* for course = {tsoha, tilpe} n = {1, 2} 
+- for course = {tira, otm} n = {1, 2, 3, 4}  
+- for course = {tsoha, tilpe} n = {1, 2} 
 * n = {1, 2, 3} from each course have registered to the course at WebOodi  
 * n = {1, 2} have already registered on Labtool and n = {1} has points from weeks and comments  
 * n = {3} has not registered on Labtool and has not set an email address  
