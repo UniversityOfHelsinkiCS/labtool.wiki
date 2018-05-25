@@ -1,6 +1,6 @@
 ### Test data location
 
-For database the seed files located at /backend/server/seeders.  
+For database the seed files are located at /backend/server/seeders.  
 For fake-Kurki the response files are located at /Kurki_simulation/responses
 
 Please note that the data in these two locations needs to match in order for the application to work properly.
