@@ -19,7 +19,7 @@ At backend folder:
 
 ### Updating test data
 
-Run delete_test_data, then add_test_data.
+Run **delete_test_data**, then **add_test_data**.
 
 ### Test data users
 Test data contains various users to use in diffent scenarios.  
