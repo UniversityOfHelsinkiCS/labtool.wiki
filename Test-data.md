@@ -36,3 +36,18 @@ User paaopettaja is admin and teacher for all courses
 * Courses tira and otm have been imported to Labtool, have registered users and have weekly points awarded
 * Course tsoha has been imported to Labtool, but there are no registered Labtool users yet and the course is inactive
 * Course tilpe has not been imported yet, so it can be found from {backendurl}/admin
+
+### Username cheatsheet
+paaopettaja  
+tiraopiskelija1   
+...  
+tiraohjaaja  
+otmopiskelija1  
+...  
+otmohjaaja  
+tsohaopiskelija1  
+...  
+tsohaohjaaja  
+tilpeopiskelija1  
+...  
+tilpeohjaaja
