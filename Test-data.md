@@ -17,7 +17,7 @@ At backend folder:
 
 `$ npm run delete_test_data`
 
-## Updating test data
+### Updating test data
 
 Run delete_test_data, then add_test_data
 
