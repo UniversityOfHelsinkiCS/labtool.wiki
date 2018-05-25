@@ -19,27 +19,27 @@ At backend folder:
 
 ### Updating test data
 
-Run delete_test_data, then add_test_data
+Run delete_test_data, then add_test_data.
 
 ### Test data users
-Test data contains various users to use in diffent scenarios  
+Test data contains various users to use in diffent scenarios.  
 Username format for students is **{course}** opiskelija **{n}** where
 - for course = {tira, otm} n = {1, 2, 3, 4}
 - for course = {tsoha, tilpe} n = {1, 2}  
 
-n = {1, 2, 3} from each course have registered to the course at WebOodi  
-n = {1, 2} have already registered on Labtool and n = {1} has points from weeks and comments  
-n = {3} has not registered on Labtool and has not set an email address  
-n = {4} has not registered to the course on WebOodi and should not be able to register on Labtool  
+n = {1, 2, 3} from each course have registered to the course at WebOodi.  
+n = {1, 2} have already registered on Labtool and n = {1} has points from weeks and comments.  
+n = {3} has not registered on Labtool and has not set an email address.  
+n = {4} has not registered to the course on WebOodi and should not be able to register on Labtool.  
 
-Username format for assistant teacher is {course}ohjaaja where course = {tira, otm}    
-User paaopettaja is admin and teacher for all courses  
+Username format for assistant teacher is {course}ohjaaja where course = {tira, otm}.    
+User paaopettaja is admin and teacher for all courses.  
 
 
 ### Test data courses
-Courses tira and otm have been imported to Labtool, have registered users and have weekly points awarded  
-Course tsoha has been imported to Labtool, but there are no registered Labtool users yet and the course is inactive  
-Course tilpe has not been imported yet, so it can be found from {backendurl}/admin
+Courses tira and otm have been imported to Labtool, have registered users and have weekly points awarded.  
+Course tsoha has been imported to Labtool, but there are no registered Labtool users yet and the course is inactive.  
+Course tilpe has not been imported yet, so it can be found from {backendurl}/admin.
 
 ### Username cheatsheet
 paaopettaja  
