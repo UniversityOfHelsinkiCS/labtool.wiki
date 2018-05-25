@@ -38,7 +38,7 @@ Username format for students is **{course}opiskelija{n}** where
 **{3}** has not set an email address and has not registered on Labtool but should be able to.  
 **{4}** has not registered to the course on WebOodi and should not be able to register on Labtool.  
 
-- for course = {tsoha, tilpe} n = {1, 2}  
+- for course = {tsoha, tili} n = {1, 2}  
 **{1, 2}** have registered on WebOodi but not yet on Labtool
 
 Username format for assistant teacher is **{course}ohjaaja** where course = {tira, otm, tsoha, tili}.    
