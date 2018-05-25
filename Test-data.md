@@ -23,7 +23,7 @@ Run delete_test_data, then add_test_data
 
 ### Test data users
 Test data contains various users to use in diffent scenarios  
-Username format for students is {course}opiskelija{n} where
+Username format for students is **{course}**opiskelija**{n}** where
 - for course = {tira, otm} n = {1, 2, 3, 4}
 - for course = {tsoha, tilpe} n = {1, 2}  
 
