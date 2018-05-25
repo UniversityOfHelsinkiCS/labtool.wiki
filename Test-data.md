@@ -28,7 +28,7 @@ Username format for students is **{course}opiskelija{n}** where
 - for course = {tira, otm} n = {1, 2, 3, 4}  
 **{1, 2, 3}** from each course have registered to the course at WebOodi.  
 **{1, 2}** have already registered on Labtool and **{1}** has points from weeks and comments.  
-**{3}** has not registered on Labtool and has not set an email address.  
+**{3}** has not set an email address and has not registered on Labtool but should be able to.  
 **{4}** has not registered to the course on WebOodi and should not be able to register on Labtool.  
 
 - for course = {tsoha, tilpe} n = {1, 2}  
