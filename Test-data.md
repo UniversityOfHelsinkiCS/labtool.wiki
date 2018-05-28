@@ -6,7 +6,7 @@ For fake-Kurki the response files are located at /Kurki_simulation/responses
 Please note that the data in these two locations needs to match in order for the application to work properly.
 
 ### Initialize database
-It's good to clear up the database to avoid conflicts. 
+It's good to clear up the database to avoid conflicts. Remember to shut down the server first.
 
 At backend folder:
 
