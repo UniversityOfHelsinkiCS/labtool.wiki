@@ -25,8 +25,8 @@ At backend folder:
 `$ npm run delete_test_data`
 
 ### Updating test data after making changes
-
-Run **delete_test_data**, then **add_test_data**.
+Run
+`$ ./refresh.sh` 
 
 ### Test data users
 Test data contains various users to use in different scenarios.  
