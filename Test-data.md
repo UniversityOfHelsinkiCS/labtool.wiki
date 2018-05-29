@@ -41,6 +41,8 @@ Username format for students is **{course}opiskelija{n}** where
 - for course = {tsoha, tili} n = {1, 2}  
 **{1, 2}** have registered on WebOodi but not yet on Labtool
 
+User superopiskelija is registered to all imported courses.
+
 Username format for assistant teacher is **{course}ohjaaja** where course = {tira, otm, tsoha, tili}.    
 User **paaopettaja** is admin and teacher for all courses.  
 
@@ -64,3 +66,4 @@ tsohaohjaaja
 tilpeopiskelija1  
 ...  
 tilpeohjaaja
+superopiskelija
