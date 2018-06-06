@@ -18,3 +18,7 @@ in the backend repository, run
 in the labtool2.0 repository, run
 
 ```npm test```
+
+if you have intentionally modified a component and the snapshot test fails, you can update the snapshot by running
+
+```npm test -- -u```
