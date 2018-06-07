@@ -10,15 +10,19 @@ Follow these steps in order.
 ***
    - **Option 1 (PREFERRED METHOD)**:
 
-Download Docker. Follow the instrcutions on https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-from-a-package 
+Download Docker. Follow the instructions on https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-from-a-package 
 
-Check to make sure Docker daemon is runnin by typing
+Check to make sure Docker daemon is running by typing
 
 ```sudo systemctl status docker```
 
 If it is not, type
 
 ```sudo systemctl start docker```
+
+After you've downloaded Docker, you need to install Docker Compose. Follow the instructions on 
+
+https://docs.docker.com/compose/install/
 
 Create docker-compose.yml into some directory outside of the project directory (one level up) with the content: 
 ```sh
