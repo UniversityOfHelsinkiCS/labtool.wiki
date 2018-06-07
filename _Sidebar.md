@@ -4,4 +4,6 @@
 
 # About this project
 
+[[What this application does/Features|Features]]
+
 [[How to use]]
