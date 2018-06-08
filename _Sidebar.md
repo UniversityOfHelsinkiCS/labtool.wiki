@@ -1,6 +1,6 @@
 # For new developers
 
-[[How to use]]
+[[Setting up development environment|How to use]]
 
 # About this project
 
