@@ -9,9 +9,10 @@ Users can have multiple roles:
 * View login page
 
 ### Logged in student can
-* **View all courses** that exist within the Labtool system, whether those courses are active or not
+* **View all courses** that exist within the Labtool system
 * **Edit** their **e-mail** address
 * **Register** to an active course, if they have first made an official registration to it on WebOodi
+* **See** the **courses they have registered into**
 * **Edit** their **information** related to their course project such as its name and github repository address
 * **See** the weekly **points and feedback** the teacher has given them
 * **Comment the weekly feedback**
@@ -22,6 +23,7 @@ Users can have multiple roles:
 
 ### Logged in teacher/assistant can
 * **Make** a **course** they are teaching **active/inactive**, there by allowing/preventing students to register to it on Labtool
+* **See** the **courses they are teaching/assisting**
 * **Edit** the **course info**, such as weekly point maxims, amount of weeks and and active week
 * **Add assistants** to their course
 * **Remove assistants** to their course
