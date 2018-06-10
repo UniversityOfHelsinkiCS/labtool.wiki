@@ -8,9 +8,11 @@ Users can have multiple roles:
 ### Every user can
 * View login page
 
-### Logged in student can
+### Logged in user can
 * **View all courses** that exist within the Labtool system
 * **Edit** their **e-mail** address
+
+### Logged in student can
 * **Register** to an active course, if they have first made an official registration to it on WebOodi
 * **See** the **courses they have registered into**
 * **Edit** their **information** related to their course project such as its name and github repository address
