@@ -14,17 +14,26 @@ Users can have multiple roles:
 * **Register** to an active course, if they have first made an official registration to it on WebOodi
 * **Edit** their **information** related to their course project such as its name and github repository address
 * **See** the weekly **points and feedback** the teacher has given them
-* **Comment the weekly feedback** and see other comments related to the course week
+* **Comment the weekly feedback**
+* **See student visible comments** related to the course week
+* **See** the **assisting teacher** assigned for them
+* **See** the **peer reviews** they have been **assigned** to do
+* See who is assigned to peer review them
 
-### Logged in official course teacher can
+### Logged in teacher/assistant can
 * **Make** a **course** they are teaching **active/inactive**, there by allowing/preventing students to register to it on Labtool
 * **Edit** the **course info**, such as weekly point maxims, amount of weeks and and active week
 * **Add assistants** to their course
+* **Remove assistants** to their course
 * **View all students** of that course
+* **Filter student list** according to who their assistant is
 * **See** their **students'** project **info**, weekly points and feedback if it has been given
-* **See** all the **comments** related to student projects, including those that are visible only to teachers and assistants
+* **See all** the **comments** related to student projects
 * **Give points and feedback** to students
-* **Give comments** related to a student's course week, also ones that are visible to only teachers and assistant
+* **Give comments** to a student related to a their course week
+* **Give comments visible to only other assistants/teachers**
+* **Assign** an **assistant** to a student
+* **Select** a **peer reviewer** for their students
 
 ### Admin can
 * **Import courses** into Labtool
