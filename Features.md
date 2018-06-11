@@ -17,7 +17,7 @@ Users can have multiple roles:
 * **See** the **courses they have registered into**
 * **Edit** their **information** related to their course project such as its name and github repository address
 * **See** the weekly **points and feedback** the teacher has given them
-* **Comment the weekly feedback**
+* **Comment the weekly feedback**; comments support **Markdown**
 * **See student visible comments** related to the course week
 * **See** the **assisting teacher** assigned for them
 * **See** the **peer reviews** they have been **assigned** to do
@@ -26,18 +26,19 @@ Users can have multiple roles:
 ### Logged in teacher/assistant can
 * **Make** a **course** they are teaching **active/inactive**, there by allowing/preventing students to register to it on Labtool
 * **See** the **courses they are teaching/assisting**
-* **Edit** the **course info**, such as weekly point maxims, amount of weeks and and active week
+* **Edit** the **course info**, such as **maximum points** for a week, **amount of weeks** and **active week**
 * **Add assistants** to their course
 * **Remove assistants** to their course
 * **View all students** of that course
 * **Filter student list** according to who their assistant is
-* **See** their **students'** project **info**, weekly points and feedback if it has been given
+* **See** their **students'** project **info**, weekly **points and feedback** if it has been given
 * **See all** the **comments** related to student projects
-* **Give points and feedback** to students
-* **Give comments** to a student related to a their course week
-* **Give comments visible to only other assistants/teachers**
-* **Assign** an **assistant** to a student
-* **Select** a **peer reviewer** for their students
+* **Give weekly points** to students; partial points are supported
+* **Give weekly feedback** to students; feedback supports **Markdown**
+* **Give comments** to a student related to a their course week; comments support **Markdown**
+* **Give comments visible to only other assistants/teachers**; comments support **Markdown**
+* **Assign** and **change** the **assistant** of their students
+* **Select** and **change** the **peer reviewer** for their students
 
 ### Admin can
 * **Import courses** into Labtool
