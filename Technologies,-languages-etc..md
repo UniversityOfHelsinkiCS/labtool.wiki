@@ -1,12 +1,16 @@
 * JavaScript
-* Node.js
-* Node: Sequalize
-* React
-* Redux
+    * Redux (manages frontend state)
+    * React (used for frontend user-interface)
+    * Node.js (serverside execution of JavaScript)
+        * Sequalize (talks with the database)
 * Postgresql
+
+...
+
 * Travis
 * Docker
 * Dockerhub
+
 ...
 
 Good to have for developing:
