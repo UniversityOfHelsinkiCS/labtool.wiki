@@ -46,6 +46,8 @@ User **superopiskelija** is registered to all imported courses and all WebOodi c
 Username format for assistant teacher is **{course}ohjaaja** where course = {tira, otm, tsoha, tili}.    
 User **paaopettaja** is admin and teacher for all courses.  
 
+Course 'Ohjelmistotekniikan menetelmät' includes 200 random students to test the functionality of the application with large courses.
+
 
 ### Test data courses
 Courses **tira** and **otm** have been imported to Labtool, have registered users and have weekly points awarded.  
