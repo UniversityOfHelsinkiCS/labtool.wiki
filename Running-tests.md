@@ -24,3 +24,5 @@ if you have intentionally modified a component and the snapshot test fails, you 
 ```npm test -- -u```
 
 **Remember to commit the snapshot changes!**
+
+If the snapshot tests pass locally but fail on Travis, make sure your package.json is up to date. Run `npm install` if necessary.
