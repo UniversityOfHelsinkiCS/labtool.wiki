@@ -38,14 +38,14 @@ Username format for students is **{course}opiskelija{n}** where
 **{3}** has not set an email address and has not registered on Labtool but should be able to.  
 **{4}** has not registered to the course on WebOodi and should not be able to register on Labtool.  
 
-- for course = {tsoha, tili} n = {1, 2}  
+- for course = {tsoha, tilpe} n = {1, 2}  
 **{1, 2}** have registered on WebOodi but not yet on Labtool
 
 User **superopiskelija** is registered to all imported courses and all WebOodi courses.
 
 Users **otmohjaaja1** - **otmohjaaja10** are assistants on the course **otm** to test filtering by assistant.
 
-Username format for assistant teacher is **{course}ohjaaja** where course = {tira, otm, tsoha, tili}.    
+Username format for assistant teacher is **{course}ohjaaja** where course = {tira, otm, tsoha, tilpe}.    
 User **paaopettaja** is admin and teacher for all courses.  
 
 
