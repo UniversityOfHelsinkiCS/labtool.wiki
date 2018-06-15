@@ -50,9 +50,9 @@ User **paaopettaja** is admin and teacher for all courses.
 
 
 ### Test data courses
-Courses **tira** and **otm** have been imported to Labtool, have registered users and have weekly points awarded.  
-Course **tsoha** has been imported to Labtool, but there are no registered Labtool users yet and the course is inactive.  
-Course **tilpe** has not been imported yet, so it can be found from {backendurl}/admin.  
+Courses **Aineopintojen harjoitustyö: Tietorakenteet ja algoritmit** and **Ohjelmistotekniikan menetelmät** have been imported to Labtool, have registered users and have weekly points awarded.  
+Course **Aineopintojen harjoitustyö: Tietokantasovellus** has been imported to Labtool, but there are no registered Labtool users yet and the course is inactive.  
+Course **Aineopintojen harjoitustyö: Tietoliikenne** has not been imported yet, so it can be found from {backendurl}/admin.  
 Course **'Ohjelmistotekniikan menetelmät'** includes 200 random students with tag and assistant to test the functionality of the application with large courses.
 
 ### Username cheatsheet
