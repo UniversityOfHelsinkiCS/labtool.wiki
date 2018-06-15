@@ -1,1 +1,1 @@
-![quickdbd-free diagram](https://user-images.githubusercontent.com/2444326/41455047-578bb8da-7084-11e8-8445-cf7e7cad6d8d.png)
+![quickdbd-free diagram 1](https://user-images.githubusercontent.com/2444326/41455187-edc566f2-7084-11e8-9d9d-4df80e58359e.png)
