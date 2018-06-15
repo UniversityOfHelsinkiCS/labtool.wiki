@@ -43,6 +43,8 @@ Username format for students is **{course}opiskelija{n}** where
 
 User **superopiskelija** is registered to all imported courses and all WebOodi courses.
 
+Users **otmohjaaja1** - **otmohjaaja10** are assistants on the course **otm** to test filtering by assistant.
+
 Username format for assistant teacher is **{course}ohjaaja** where course = {tira, otm, tsoha, tili}.    
 User **paaopettaja** is admin and teacher for all courses.  
 
@@ -51,7 +53,7 @@ User **paaopettaja** is admin and teacher for all courses.
 Courses **tira** and **otm** have been imported to Labtool, have registered users and have weekly points awarded.  
 Course **tsoha** has been imported to Labtool, but there are no registered Labtool users yet and the course is inactive.  
 Course **tilpe** has not been imported yet, so it can be found from {backendurl}/admin.  
-Course **'Ohjelmistotekniikan menetelmät'** includes 200 random students to test the functionality of the application with large courses.
+Course **'Ohjelmistotekniikan menetelmät'** includes 200 random students with tag and assistant to test the functionality of the application with large courses.
 
 ### Username cheatsheet
 paaopettaja  
