@@ -56,7 +56,7 @@ Course **Aineopintojen harjoitustyö: Tietokantasovellus** has been imported to 
 
 Course **Aineopintojen harjoitustyö: Tietoliikenne** has not been imported yet, so it can be found from {backendurl}/admin.  
 
-Course **'Ohjelmistotekniikan menetelmät'** includes 200 random students with tag and assistant to test the functionality of the application with large courses.
+Course **Ohjelmistotekniikan menetelmät** includes 200 random students with tag and assistant to test the functionality of the application with large courses.
 
 ### Username cheatsheet
 paaopettaja  
