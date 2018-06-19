@@ -103,6 +103,15 @@ Crontab lines in this case to start at system startup and daily at 4 AM restart 
 ```
 Our development test server is set to run every 15 minutes. For that reason it might be useful to have another script that cleans old container images and have it run periodically. In this case we run it every Sunday at 4:05 AM.
 
+If you feel the need to  disable the cronjobs, to avoid crashes every 15 minutes., for example when doing a demo, you can do it the following way:
+
+First you need to contact the remote server, containing the development branch code. At the server do the following: 
+```
+sudo -i
+crontab -e
+```
+Then comment out the lines you wish to disable.
+
 ### proxy_pass in nginx.conf
 
 under http server create two locations as following:
