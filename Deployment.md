@@ -34,6 +34,7 @@ services:
       - DB_HOST=db
       - ADMIN_PW=changeme
       - KURKI_URL=https://opetushallinto.cs.helsinki.fi
+      - FRONTEND_URL=https://example.com/path/to/frontend
     volumes:
       - /data/scripts_labtool_2018k:/data/scripts_labtool_2018k
     image: labtool/labtool-backend:production
@@ -62,6 +63,8 @@ In your local docker-compose.yml file please do change the environment variables
 * DB_NAME is the name of the database in use.
 * DB_HOST is the hostname of the database server.
 * ADMIN_PW is the password used to access the backend admin page.
+* KURKI_URL defines the **uri** of university administration server to be used.
+* FRONTEND_URL is used to link users to the correct page from email notifications.
 
 Make sure that the update.sh is executable by your system super user. This because super user privileges are a requirement for running docker containers.
 
