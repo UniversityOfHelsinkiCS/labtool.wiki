@@ -21,12 +21,13 @@ Users can have multiple roles:
 * **See student visible comments** related to the course week
 * **See** the **assisting teacher** assigned for them
 * **See** the **peer reviews** they have been **assigned** to do
-* See who is assigned to peer review them
+* **See** the **final review** if the course has one and they have been given one
 
 ### Logged in teacher/assistant can
 * **Make** a **course** they are teaching **active/inactive**, there by allowing/preventing students to register to it on Labtool
 * **See** the **courses they are teaching/assisting**
 * **Edit** the **course info**, such as **maximum points** for a week, **amount of weeks** and **active week**
+* **Add** or remove a **final review**
 * **Add assistants** to their course
 * **Remove assistants** to their course
 * **View all students** of that course
@@ -35,10 +36,17 @@ Users can have multiple roles:
 * **See all** the **comments** related to student projects
 * **Give weekly points** to students; partial points are supported
 * **Give weekly feedback** to students; feedback supports **Markdown**
+* **Use** a related **checklist**, if it exists, when giving feedback or final review
+* **Create** or **modify** a **checklist** for a course week
 * **Give comments** to a student related to a their course week; comments support **Markdown**
 * **Give comments visible to only other assistants/teachers**; comments support **Markdown**
 * **Assign** and **change** the **assistant** of their students
-* **Select** and **change** the **peer reviewer** for their students
+* **Tag student projects** and **un-tag** them
+* **Add, remove** and **modify tags** in the system
+* **Select** and **change** the **peer reviewer** for their students:
+  * **by hand**
+  * **automatically by random** affecting all students
+  * **automatically by** random affecting only students with a certain **tag**
 
 ### Admin can
 * **Import courses** into Labtool
