@@ -39,6 +39,7 @@ Users can have multiple roles:
   * **by hand**
   * **automatically by random** affecting all students
   * **automatically by** random affecting only students with a certain **tag**/tags
+  * **automatically by** who is **not-assigned** a peer-review target
 #### Give points, feedback and comments to students
 * **Filter student list** according to who their assistant is or what tags they have
 * **See** their **students'** project **info**, weekly **points and feedback** if it has been given
