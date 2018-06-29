@@ -7,12 +7,12 @@ Our course project work consists of separate frontend and backend NodeJS applica
 
 Files associated with the frontend are found in the path /labtool2.0 and the Dockerfile from the repository root. All files associated with the backend are found under /backend path. 
 
-## Frontend 
+# Frontend 
 
 
 The frontend of the project **(labtool2.0)** is structured in a following way:
 
-### Index.js and App.js
+## Index.js and App.js
 **Index.js** is the file that is started when you run the project. It contains some imports for the whole application
 such as redux provider and redux store, and react-router. 
 
@@ -20,12 +20,17 @@ such as redux provider and redux store, and react-router.
 and is the component that checks that a) user is logged in b) user has set an e-mail. After these two conditions
 have been met, the routes actually start to function.
 
-### Reducer folder and Store.js (Redux)
+## Reducer folder and Store.js (Redux)
 **Reducers** are all located src/reducers folder. They make use of Redux to create stores for the application, that it uses to provide the information to be displayed on different pages. 
 
 **store.js** is located on the root on the folder, and imports all reducers created to reducers folder. store.js also imports the middlewares that redux uses, which in this case are thunk, that makes async actions in redux possible, and apiConnection, that is explained below.
 
-### Util folder (apiConnection)
+## Util folder (apiConnection)
+
+### Simple explanation
+**apiConnections.js talks to the backend.** It send the backend request. The request have a prefix, such as 'CI_GET_ONE_'. When a request to backend is made, is dispatches a message 'CI_GET_ONE_ATTEMPT' to the frontend system. (Reducers listen to these messages.) If the request is successfull, it dispatches a message 'CI_GET_ONE_SUCCESS' to the system and if not, it dispatches 'CI_GET_ONE_FAILURE'.
+
+### Technical explanation
 **apiConnection.js** is a middleware that fusions axios, the module that communicates with the api, and redux.
 You use it with the function "callController" that is inside the file. callController is given the following things:
 - route, which is the last part of the api's address that is called **(www.api.com/{thisIsRoute})**
@@ -35,15 +40,15 @@ You use it with the function "callController" that is inside the file. callContr
  
 After this, apiConnections function handleRequest, which is a redux listener, hears the request and puts it on callApi which then calls axios. Then if, the request didnt result in error a **prefix_SUCCESS** message is dispatched, which other reducers can use to do stuff. If the axios request results in an error, a **prefix_FAILURE** message is dispatched, which again, other reducers can listen and react accordingly.
 
-### Services folder
+## Services folder
 **Services** is located in src/services. It contains all the requests that the application uses to make apiConnection calls. It has the paths and prefixes and routes hardcoded which apiconnection uses.
 
-### Components
+## Components
 src/components/pages contains all the pages the application uses. They use semantic-ui (https://react.semantic-ui.com/introduction) library and make heavy use of the the redux stores (app.js also uses these!). They also import the api communication methods from services folder.
 
 
 
-## Backend
+# Backend
 
  1. Is a plain NodeJS implementation
     * less facepalming than with react-scripts
@@ -72,7 +77,7 @@ src/components/pages contains all the pages the application uses. They use seman
 
  7. Tests "implemented" with mocha and supertest. Http requests mocked with nock.
 
-## Travis & Dockerhub
+# Travis & Dockerhub
 
  1.  Split into stages, tests and integration tests, where the almost nonexistent tests for backend and frontend are run in separate build jobs and the latter integration test stage with no actual tests run only if the backend and frontend tests both pass.
     * The good thing about not having too many tests at this point is that the project is highly modifiable. Nothing has been carved into stone that something has to be implemented some way.
