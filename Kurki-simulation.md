@@ -1,4 +1,4 @@
-App for simulating KurkiAPI
+**Kurki simulation** or **Fake Kurki** is an app for simulating KurkiAPI. It is very usefull for development purposes and let's one log in using fake accounts. It also has fake information about courses that it can give to backend, when backend makes requests to KurkiAPI.
 
 ### HOW TO CONFIGURE
 
