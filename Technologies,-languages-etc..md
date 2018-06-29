@@ -21,4 +21,9 @@ Good to have for developing:
 * Redux dev tools extension for browser
 * PGadmin
 
-Things you need to install to be able to develop: TO BE WRITTEN
+Things you need to install to be able to develop:
+
+* Docker
+* Docker-compose
+* Node.js
+* npm (Node Package Manager)
