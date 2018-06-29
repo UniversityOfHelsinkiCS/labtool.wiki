@@ -16,6 +16,6 @@
 
 [[What this application does/Features|Features]]
 
-[[How to use]]
+[[How to use]] | [[Deployment]]
 
 [[License]]
