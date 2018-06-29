@@ -10,3 +10,7 @@ In your terminal give the following commands at the backend folder, in order to 
 Start the server in your terminal with following command at the project root folder (for now in database folder):
 
 `$ npm run start`
+
+**You must use migrations when editing the database because the production database cannot be dropped!!!**
+
+[Migrations documentation](http://sequelize.readthedocs.io/en/latest/docs/migrations/)
