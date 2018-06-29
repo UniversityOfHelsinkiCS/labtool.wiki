@@ -27,10 +27,6 @@ have been met, the routes actually start to function.
 
 ## Util folder (apiConnection)
 
-### Simple explanation
-**apiConnections.js talks to the backend.** It send the backend request. The request have a prefix, such as 'CI_GET_ONE_'. When a request to backend is made, is dispatches a message 'CI_GET_ONE_ATTEMPT' to the frontend system. (Reducers listen to these messages.) If the request is successfull, it dispatches a message 'CI_GET_ONE_SUCCESS' to the system and if not, it dispatches 'CI_GET_ONE_FAILURE'.
-
-### Technical explanation
 **apiConnection.js** is a middleware that fusions axios, the module that communicates with the api, and redux.
 You use it with the function "callController" that is inside the file. callController is given the following things:
 - route, which is the last part of the api's address that is called **(www.api.com/{thisIsRoute})**
