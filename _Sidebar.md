@@ -19,3 +19,5 @@
 [[How to use]] | [[Deployment]]
 
 [[License]]
+
+[[Technologies, languages etc.]]
