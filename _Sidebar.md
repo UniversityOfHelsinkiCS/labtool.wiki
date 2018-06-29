@@ -12,6 +12,8 @@
 
 [[Automatic code formatting|Linting]]
 
+[[About deployment and test server|Deployment]]
+
 # About this project
 
 [[What this application does/Features|Features]]
