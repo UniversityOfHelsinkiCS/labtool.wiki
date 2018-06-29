@@ -2,7 +2,7 @@
 
 ### Frontend
 
-Frontend has snapshot tests for all current pages except [list here]. They test if the page renders correctly, if the state is some given state. Current frontend test do not test, for example, if the state changes correctly.
+Frontend has snapshot tests for all current pages except for(?) CoursePage's student side (the test is broken). They test if the page renders correctly, if the state is some given state. Current frontend test do not test, for example, if the state changes correctly.
 
 ### Backend
 
