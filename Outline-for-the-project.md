@@ -1,5 +1,8 @@
 # Project outline
 
+![temp1](https://user-images.githubusercontent.com/2444326/42080413-4fef5ba6-7b8b-11e8-9520-92a442992f51.jpg)
+![temp2](https://user-images.githubusercontent.com/2444326/42080422-56ab5e36-7b8b-11e8-81a4-1d101a4c5296.jpg)
+
 Our course project work consists of separate frontend and backend NodeJS applications. 
 
 Files associated with the frontend are found in the path /labtool2.0 and the Dockerfile from the repository root. All files associated with the backend are found under /backend path. 
