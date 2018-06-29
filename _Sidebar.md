@@ -4,7 +4,7 @@
 
 [[How it works (technical explanation)|Outline for the project]]
 
-[[What is tested ATM|Tests]]
+[[How and what testing is done|Tests]]
 
 # About this project
 
