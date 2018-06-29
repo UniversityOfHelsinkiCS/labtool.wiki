@@ -35,8 +35,6 @@ services:
       - ADMIN_PW=changeme
       - KURKI_URL=https://opetushallinto.cs.helsinki.fi
       - FRONTEND_URL=https://example.com/path/to/frontend
-    volumes:
-      - /data/scripts_labtool_2018k:/data/scripts_labtool_2018k
     image: labtool/labtool-backend:production
     ports:
       - "6001:3001"
