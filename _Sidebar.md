@@ -4,7 +4,7 @@
 
 [[How it works (technical explanation)|Outline for the project]]
 
-[[What testing is done ATM|Tests]]
+[[What testing is done ATM|Tests]] | [[Running tests]]
 
 [[Database init and how to use and edit]] | [[Database graph|Database]]
 
