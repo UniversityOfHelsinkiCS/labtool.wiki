@@ -6,6 +6,8 @@
 
 [[What testing is done ATM|Tests]]
 
+[[Database init and how to use and edit]]
+
 # About this project
 
 [[What this application does/Features|Features]]
