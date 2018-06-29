@@ -8,6 +8,8 @@
 
 [[Database init and how to use and edit]]
 
+[[Developing with the help of test data and fake-Kurki|Kurki simulation]]
+
 # About this project
 
 [[What this application does/Features|Features]]
