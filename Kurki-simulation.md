@@ -1,6 +1,6 @@
 **Kurki simulation** or **Fake Kurki** is an app for simulating KurkiAPI. It is very usefull for development purposes and let's one log in using fake accounts. It also has fake information about courses that it can give to backend, when backend makes requests to KurkiAPI.
 
-Using Kurki simulation and existing [[test data|Test data]] (seeders) together is recommended: start the backend by running script ```restart-test.sh``` which is found in the backend repository.
+Using Kurki simulation and existing **[[test data|Test data]]** (seeders) together is recommended: start the backend by running script ```restart-test.sh``` which is found in the backend repository.
 
 ### HOW TO CONFIGURE
 
