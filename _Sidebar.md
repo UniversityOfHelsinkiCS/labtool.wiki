@@ -2,6 +2,8 @@
 
 [[Setting up development environment|How to use]]
 
+[[How it works (technical explanation)|Outline for the project]]
+
 # About this project
 
 [[What this application does/Features|Features]]
