@@ -10,6 +10,8 @@
 
 [[Developing with the help of test data and fake-Kurki|Kurki simulation]]
 
+[[Automatic code formatting|Linting]]
+
 # About this project
 
 [[What this application does/Features|Features]]
