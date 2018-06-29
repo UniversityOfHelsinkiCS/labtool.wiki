@@ -107,8 +107,8 @@ npm start
 
 ### - Testing
 
-see [Running tests](https://github.com/labtool/labtool/wiki/Running-tests)
+See [Running tests](https://github.com/labtool/labtool/wiki/Running-tests)
 
 ### - Code style
 
-see [Linting](https://github.com/labtool/labtool/wiki/Linting)
+See [Linting](https://github.com/labtool/labtool/wiki/Linting)
