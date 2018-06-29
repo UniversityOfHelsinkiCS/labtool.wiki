@@ -55,13 +55,21 @@ User **opettajaeinumeroa** is defined at fake-Kurki and can be used to test impo
 ### Test data courses
 Courses **Aineopintojen harjoitustyö: Tietorakenteet ja algoritmit** and **Ohjelmistotekniikan menetelmät** have been imported to Labtool, have registered users and have weekly points awarded.  
 
-Course **Aineopintojen harjoitustyö: Tietokantasovellus** has been imported to Labtool, but there are no registered Labtool users yet and the course is inactive.  
-
 Course **Ohjelmistotekniikan menetelmät** includes 200 random students with tag and assistant to test the functionality of the application with large courses.
+
+Course **Aineopintojen harjoitustyö: Tietokantasovellus** has been imported to Labtool, but there are no registered Labtool users yet and the course is inactive.  
 
 Course **Aineopintojen harjoitustyö: Tietoliikenne** has not been imported yet, so it can be found from {backendurl}/admin.  
 
 Course **Aineopintojen harjoituskurssi: Opettajalla ei opiskelijanumeroa** is not imported yet and can be used to test importing a course from scratch.
+
+### Weeks, comments, codereviews, tags, checklists
+
+Courses **Tietorakenteet ja algoritmit** and ** Ohjelmistotekniikan menetelmät** have students named **Maarit Mirja Opiskelija** and **Sanna Sofia Makkonen**, respectively, who have reviewed weeks. Makkonen also has comments.
+
+These courses also have some code reviews and tags assigned. 
+
+There is a checklist available for week 1 of **Tietorakenteet ja algoritmit** and **Tietoliikenne**.
 
 ### Username cheatsheet
 paaopettaja  
@@ -76,6 +84,6 @@ tsohaopiskelija1
 tsohaohjaaja  
 tilpeopiskelija1  
 ...  
-tilpeohjaaja
-superopiskelija
+tilpeohjaaja  
+superopiskelija  
 opettajaeinumeroa
