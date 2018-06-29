@@ -65,7 +65,7 @@ Course **Aineopintojen harjoituskurssi: Opettajalla ei opiskelijanumeroa** is no
 
 ### Weeks, comments, codereviews, tags, checklists
 
-Courses **Tietorakenteet ja algoritmit** and ** Ohjelmistotekniikan menetelmät** have students named **Maarit Mirja Opiskelija** and **Sanna Sofia Makkonen**, respectively, who have reviewed weeks. Makkonen also has comments.
+Courses **Tietorakenteet ja algoritmit** and **Ohjelmistotekniikan menetelmät** have students named **Maarit Mirja Opiskelija** and **Sanna Sofia Makkonen**, respectively, who have reviewed weeks. Makkonen also has comments.
 
 These courses also have some code reviews and tags assigned. 
 
