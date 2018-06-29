@@ -6,7 +6,7 @@
 
 [[What testing is done ATM|Tests]]
 
-[[Database init and how to use and edit]]
+[[Database init and how to use and edit]] | [[Database graph|Database]]
 
 [[Developing with the help of test data and fake-Kurki|Kurki simulation]]
 
