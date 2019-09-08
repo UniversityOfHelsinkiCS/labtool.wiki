@@ -35,7 +35,7 @@ You can now start your front- and backend normally and your project will use the
 Remember to log in with one of the test users from users.js. The password for all of them is ```password```.
 
 ### Fake login for Shibboleth
-With Shibboleth, a fake login can also be used. Set the environment variable `USE_FAKE_LOGIN=ThisIsNotProduction` for the backend and `REACT_APP_USE_FAKE_LOGIN=ThisIsNotProduction` for the frontend by using `.dev` variables. **DO NOT, UNDER ANY CIRCUMSTANCES, USE THESE VALUES IN A PRODUCTION ENVIRONMENT**.
+With Shibboleth, a fake login can also be used. Set the environment variable `USE_FAKE_LOGIN=ThisIsNotProduction` for the backend and `REACT_APP_USE_FAKE_LOGIN=ThisIsNotProduction` for the frontend by using `.env` or environment variables. **DO NOT, UNDER ANY CIRCUMSTANCES, USE THESE VALUES IN A PRODUCTION ENVIRONMENT**.
 
 when both are enabled, the frontend will allow you to choose an user to log in as, and the backend will let you. The users should be the same as for the Kurki simulation, and only users with an email address can be logged in as. The user data is available under `labtool2.0/src/utils/fakeLoginUsers.js` for the frontend and `Kurki_simulation/responses/users.js` for the backend.
 
