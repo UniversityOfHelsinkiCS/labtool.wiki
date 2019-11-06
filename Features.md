@@ -11,6 +11,7 @@ Users can have multiple roles:
 ### Logged in user can
 * **View all courses** that exist within the Labtool system
 * **Edit** their **e-mail** address
+* **Log out** from Labtool
 
 ### Logged in student can
 * **Register** to an active course, if they have first made an official registration to it on WebOodi
@@ -40,6 +41,7 @@ Users can have multiple roles:
   * **automatically by random** affecting all students
   * **automatically by** random affecting only students with a certain **tag**/tags
   * **automatically by** who is **not-assigned** a peer-review target
+* **Check** if student project repositories have **issues enabled**
 #### Give points, feedback and comments to students
 * **Filter student list** according to who their assistant is or what tags they have
 * **See** their **students'** project **info**, weekly **points and feedback** if it has been given
@@ -47,17 +49,24 @@ Users can have multiple roles:
 * **Give weekly points** to students; partial points are supported
 * **Give weekly feedback** to students; feedback supports **Markdown**
 * **Give points for** students for doing **peer reviews**
+* **Specify maximum points** for any week individually
+* **Add a note** that **only instructors can see** on any week review
 * **Use** a week related **checklist**, if it exists, when giving feedback or final review
 * **Give comments** to a student related to a their course week; comments support **Markdown**
 * **Give comments visible to only other assistants/teachers**; comments support **Markdown**
 * **Send e-mail notifications** about new comments or feedback
+* **Send mass e-mail messages** to any number of students on a course
 #### Make it easier to review students and assign peer reviews
 * **Create** or **modify** a **checklist** for a course week
 * **Copy** a week related **checklist** from another course if it has a checklist for that same week
 * **Copy** a **final review checklist** from another course
 * **Tag student projects** and **un-tag** them
 * **Add, remove** and **modify tags** in the system
+* **See earlier instances** of the course a student has participated in
+#### Other features
+* **Import courses** into Labtool
 
 
 ### Admin can
-* **Import courses** into Labtool
+* **Make** other users **admins**
+* **Assign** instructors for **any course**
