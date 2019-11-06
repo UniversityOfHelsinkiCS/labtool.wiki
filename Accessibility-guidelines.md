@@ -1,0 +1,1 @@
+Here are our **accessibility guidelines** which should be followed to an extent (full extent if possible and not too inconvenient).
