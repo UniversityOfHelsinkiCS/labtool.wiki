@@ -1,6 +1,6 @@
-Follow these steps in order.
+Follow these instructions to install a local instance of Labtool.
 
-(Use Linux.)
+Linux is recommended.
 
 ### - Cloning the project 
 - clone the project and create your own local copy of the repository
@@ -8,9 +8,11 @@ Follow these steps in order.
 ### - Getting database up and running:
 
 ***
-   - **Option 1 (PREFERRED METHOD)**:
+   - **Option 1**:
 
-Download Docker. Follow the instructions on https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-from-a-package 
+This method is preferred for actual use in production.
+
+Download Docker by following the instructions on https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-from-a-package
 
 Check to make sure Docker daemon is running by typing
 
@@ -45,7 +47,9 @@ Type the following in the directory you have docker-compose.yml:
 ```sudo docker-compose up```
 
 ***
-  - **Option 2 (DEPRICATED)**:
+  - **Option 2**:
+
+This option is **only recommended for development purposes**.
 
 Install PostgreSQL (read more: https://www.postgresql.org/)
 
@@ -92,6 +96,8 @@ For the backend, if you like, you can import the courses to your local developme
 cd /path/to/the/project/backend
 npm run import_courses
 ``` 
+
+For testing purposes, you can import test data by running `npm run add_test_data` for the backend.
 
 
 - Frontend:
