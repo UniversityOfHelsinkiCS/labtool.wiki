@@ -14,6 +14,8 @@
 
 [[About deployment and test server|Deployment]]
 
+[[Accessibility guidelines]]
+
 # About this project
 
 [[What this application does/Features|Features]]
@@ -23,5 +25,3 @@
 [[License]]
 
 [[Technologies, languages etc.]]
-
-[[Accessibility guidelines]]
