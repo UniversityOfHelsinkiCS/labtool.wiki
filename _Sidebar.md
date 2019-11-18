@@ -23,3 +23,5 @@
 [[License]]
 
 [[Technologies, languages etc.]]
+
+[[Accessibility guidelines]]
