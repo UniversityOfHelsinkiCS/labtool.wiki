@@ -1,3 +1,4 @@
+_This page is somewhat outdated_
 ![Database schema](https://raw.githubusercontent.com/UniversityOfHelsinkiCS/labtool/master/doc/schema.png)
 
 ```
