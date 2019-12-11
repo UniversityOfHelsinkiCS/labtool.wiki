@@ -23,7 +23,7 @@ Users can have multiple roles:
 * **See** the **assisting teacher** assigned for them
 * **See** the **peer reviews** they have been **assigned** to do
 * **See** the **final review** if the course has one and they have been given one
-* **Remove** themselves from **courses** entirely, if their registration has been marked as **mistaken**
+* **Remove** themselves from a **course** entirely, if their registration on it has been marked as **mistaken**
 
 ### Logged in teacher/assistant can
 #### Edit course status, info and staff
