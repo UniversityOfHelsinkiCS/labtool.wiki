@@ -23,6 +23,7 @@ Users can have multiple roles:
 * **See** the **assisting teacher** assigned for them
 * **See** the **peer reviews** they have been **assigned** to do
 * **See** the **final review** if the course has one and they have been given one
+* **Remove** themselves from **courses** entirely, if their registration has been marked as **mistaken**
 
 ### Logged in teacher/assistant can
 #### Edit course status, info and staff
@@ -34,6 +35,10 @@ Users can have multiple roles:
 * **Add assistants** to their course
 * **Remove assistants** to their course
 * **View all students** of that course
+* **Mark a student** as **dropped out** from a course
+* **Mark a student's registration** as being **mistaken**, if the student registered onto a course by mistake
+* **Import course-specific settings** from another course
+* **Export a CSV** of the students on the course
 #### Select assistants and peer review targets for students
 * **Assign** and **change** the **assistant** of their students
 * **Select** and **change** the **peer reviewer** for their students:
@@ -49,13 +54,15 @@ Users can have multiple roles:
 * **Give weekly points** to students; partial points are supported
 * **Give weekly feedback** to students; feedback supports **Markdown**
 * **Give points for** students for doing **peer reviews**
+* **Give a grade for** students when doing a **final review**
 * **Specify maximum points** for any week individually
 * **Add a note** that **only instructors can see** on any week review
-* **Use** a week related **checklist**, if it exists, when giving feedback or final review
+* **Use** a week related **checklist**, if it exists, when giving feedback, a code review or a final review
 * **Give comments** to a student related to a their course week; comments support **Markdown**
 * **Give comments visible to only other assistants/teachers**; comments support **Markdown**
 * **Send e-mail notifications** about new comments or feedback
 * **Send mass e-mail messages** to any number of students on a course
+* **Save a draft** of any week review in order to finish a review later
 #### Make it easier to review students and assign peer reviews
 * **Create** or **modify** a **checklist** for a course week
 * **Copy** a week related **checklist** from another course if it has a checklist for that same week
