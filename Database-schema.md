@@ -1,4 +1,3 @@
-_This page is somewhat outdated_
 ![Database schema](https://raw.githubusercontent.com/UniversityOfHelsinkiCS/labtool/master/doc/schema.png)
 
 ```
@@ -56,7 +55,8 @@ Table TeacherInstances {
 Table Weeks {
     id int [pk]
     studentInstanceId int [not null, ref: > StudentInstances.id]
-    points double
+    points double [null]
+    grade int [null]
     weekNumber int
     feedback string
     notified boolean
@@ -103,7 +103,7 @@ Table Checklists {
     master boolean
     maxPoints double
     week int [null]
-    codeReviewNumber int [null]
+    forCodeReview boolean
 }
 
 Table ChecklistItems {
@@ -116,6 +116,10 @@ Table ChecklistItems {
     uncheckedPoints double
     category string
     order int
+    minimumRequirement boolean
+    minimumRequirementMetIf boolean
+    minimumRequirementGradePenalty int
+    prerequisite int [ref: > ChecklistItems.id]
 }
 
 Table ReviewChecks {
